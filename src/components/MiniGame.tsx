@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import confetti from "canvas-confetti";
 import { ArrowLeft, RefreshCw } from "lucide-react";
 
-const EMOJIS = ["💖", "🧸", "🌸", "🎀", "🧁", "💌"];
+const EMOJIS = ["💖", "🧸", "🌸", "🧁"];
 
 type Card = {
   id: number;
@@ -124,7 +124,7 @@ export function MiniGame({ onBack }: { onBack: () => void }) {
           </button>
         </motion.div>
       ) : (
-        <div className="grid grid-cols-3 gap-3 sm:gap-4 w-full">
+        <div className="grid grid-cols-4 gap-3 sm:gap-4 w-full">
           {cards.map((card, index) => (
             <motion.button
               key={card.id}
